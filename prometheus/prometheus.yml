@@ -28,3 +28,8 @@ scrape_configs:
   #     - targets: ["host.docker.internal:8080"]  # macOS/Windows 전용
   #     # Linux에서는 host.docker.internal 미지원
   #     # docker-compose에 extra_hosts: ["host.docker.internal:host-gateway"] 추가 후 사용 가능
+
+  # Node.js CRUD 앱
+  - job_name: "node-app"
+    static_configs:
+      - targets: ["node-app:3001"]
